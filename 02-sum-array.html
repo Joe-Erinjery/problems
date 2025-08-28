@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Sum of Array</title></head>
+<body>
+<h2>Sum of Array</h2>
+<script>
+function sumArray(arr) {
+  return arr.reduce((acc, n) => acc + n, 0);
+}
+const nums = [1, 2, 3, 4, 5];
+document.write("Array: " + nums + "<br>");
+document.write("Sum = " + sumArray(nums));
+</script>
+</body>
+</html>
